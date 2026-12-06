@@ -1,1 +1,24 @@
-requirements.md
+# Build directories and compiler output
+/build/
+/builid/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+/compile_commands.json
+/code
+/storage_test
+*.o
+*.obj
+*.exe
+
+# Local test data and runtime files
+/data/
+/test-data/
+/run/
+
+# Local IDE and OS files
+/.idea/
+.DS_Store
+Thumbs.db
