@@ -22,3 +22,5 @@
 /.idea/
 .DS_Store
 Thumbs.db
+
+/src/storage/test
