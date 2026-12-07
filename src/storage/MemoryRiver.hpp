@@ -1,3 +1,4 @@
+#pragma once
 #ifndef BPT_MEMORYRIVER_HPP
 #define BPT_MEMORYRIVER_HPP
 

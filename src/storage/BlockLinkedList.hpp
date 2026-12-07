@@ -1,3 +1,4 @@
+#pragma once
 #include "MemoryRiver.hpp"
 #include <string>
 #include <cstring>
@@ -343,16 +344,27 @@ public:
             }
             nw_index = base.nxt_index;
         }
-        if(ret.empty()) {
+        return ret;
+    }
+    std::vector <int> find_all() {
+        std::vector <int> ret{};
+        int head = 0;
+        storage.get_info(head, 1);
+        if(!head) {
             return ret;
         }
-        std::vector <int> uni_vec{};
-        uni_vec.push_back(ret[0]);
-        for(int i = 1; i < (int)(ret.size()); i++) {
-            if(ret[i] != ret[i - 1]) {
-                uni_vec.push_back(ret[i]);
+        int nw_index = head;
+        bool find_min = false;
+        while(nw_index) {
+            Base base;
+            storage.read(base,nw_index);
+            DataSet base_data;
+            datas.read(base_data, base.data_index);
+            for(int i = 0; i < base.siz; i++) {
+                ret.push_back(base_data[i].val);
             }
+            nw_index = base.nxt_index;
         }
-        return uni_vec;
+        return ret;
     }
 };
