@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1220" viewBox="0 0 1320 1220">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#50657a"/></marker></defs>
+<rect width="1320" height="1220" fill="white"/>
+<polyline points="650.0,170 650.0,210" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="650.0,295 650.0,345" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="650.0,410 650.0,455" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="765,510.0 900,510 990,510.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="650.0,565 650.0,615" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="550,665.0 415,665.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="155,665.0 90,665 90,377.5 500,377.5" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="650.0,715 650.0,775" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="785,835.0 880,835 965,835.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1265,835.0 1290,835 1290,377.5 800,377.5" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="650.0,895 650.0,955" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="650.0,1045 650.0,1100" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="500,1140.0 50,1140 50,361.25 500,361.25" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="660.0" y="42.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" fill="#23354a">总体业务流程</text>
+<ellipse cx="650.0" cy="142.5" rx="90.0" ry="27.5" fill="#eaf5ef" stroke="#468266" stroke-width="2"/>
+<text x="650.0" y="142.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">启动</text>
+<rect x="470" y="210" width="360" height="85" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="650.0" y="238.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">检查已有数据</text>
+<text x="650.0" y="266.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">首次初始化 / 恢复业务数据</text>
+<rect x="500" y="345" width="300" height="65" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="650.0" y="377.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">读取菜单选项与参数</text>
+<polygon points="650.0,455 765,510.0 650.0,565 535,510.0" fill="#fff7e6" stroke="#b48a38" stroke-width="2"/>
+<text x="650.0" y="510.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">选择退出？</text>
+<ellipse cx="1115.0" cy="510.0" rx="125.0" ry="45.0" fill="#eaf5ef" stroke="#468266" stroke-width="2"/>
+<text x="1115.0" y="496.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">结束会话并退出</text>
+<text x="1115.0" y="524.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">保留业务数据</text>
+<polygon points="650.0,615 750,665.0 650.0,715 550,665.0" fill="#fff7e6" stroke="#b48a38" stroke-width="2"/>
+<text x="650.0" y="665.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">允许执行？</text>
+<rect x="155" y="630" width="260" height="70" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="285.0" y="665.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">提示权限不足</text>
+<polygon points="650.0,775 785,835.0 650.0,895 515,835.0" fill="#fff7e6" stroke="#b48a38" stroke-width="2"/>
+<text x="650.0" y="821.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">输入与业务条件</text>
+<text x="650.0" y="849.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">是否满足？</text>
+<rect x="965" y="795" width="300" height="80" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="1115.0" y="821.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">提示失败原因</text>
+<text x="1115.0" y="849.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">不改变业务数据</text>
+<rect x="450" y="955" width="400" height="90" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="650.0" y="986.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">执行相应业务</text>
+<text x="650.0" y="1014.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">账户 / 图书 / 交易 / 查询</text>
+<rect x="500" y="1100" width="300" height="80" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="650.0" y="1140.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">保存数据并显示结果</text>
+<text x="870.0" y="489.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">是</text>
+<text x="695.0" y="589.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">否</text>
+<text x="475.0" y="639.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">否</text>
+<text x="695.0" y="744.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">是</text>
+<text x="875.0" y="814.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">否</text>
+<text x="695.0" y="924.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">是</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1560" viewBox="0 0 1480 1560">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#50657a"/></marker></defs>
+<rect width="1480" height="1560" fill="white"/>
+<polyline points="240,250.0 440,250.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="440,305.0 240,305.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="740,230.0 790,230 790,162.5 1150,162.5" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1150,199.6 800,199.6 800,240 740,240.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="740,254.0 810,254 810,267.5 1150,267.5" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1150,304.6 820,304.6 820,264 740,264.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="740,278.0 830,278 830,372.5 1150,372.5" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="240,710.0 440,710.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="440,765.0 240,765.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1150,659.6 800,659.6 800,700 740,700.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="740,714.0 810,714 810,727.5 1150,727.5" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1150,764.6 820,764.6 820,724 740,724.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="740,738.0 830,738 830,832.5 1150,832.5" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="740,762.0 850,762 850,937.5 1150,937.5" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="240,1220.0 440,1220.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="440,1275.0 240,1275.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1150,1169.6 800,1169.6 800,1210 740,1210.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1150,1274.6 820,1274.6 820,1234 740,1234.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1150,1379.6 840,1379.6 840,1258 740,1258.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="740.0" y="42.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" fill="#23354a">分层数据流图</text>
+<text x="740.0" y="87.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">矩形：用户　圆角矩形：处理过程　双横线：数据存储　箭头：数据流向</text>
+<rect x="40" y="225" width="200" height="100" rx="0" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="140.0" y="275.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">E 用户</text>
+<rect x="440" y="225" width="300" height="100" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="590.0" y="261.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">P1</text>
+<text x="590.0" y="289.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">账户与登录处理</text>
+<text x="340.0" y="237.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">账户请求</text>
+<text x="340.0" y="324.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">处理结果</text>
+<rect x="1150" y="145" width="275" height="70" fill="#f2effa"/><path d="M1150,145 H1425 M1150,215 H1425" stroke="#78649d" stroke-width="2"/>
+<text x="1287.5" y="180.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">D1  账户资料</text>
+<text x="1022.5" y="147.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">账户变更</text>
+<text x="1022.5" y="221.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">账户资料</text>
+<rect x="1150" y="250" width="275" height="70" fill="#f2effa"/><path d="M1150,250 H1425 M1150,320 H1425" stroke="#78649d" stroke-width="2"/>
+<text x="1287.5" y="285.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">D2  登录状态</text>
+<text x="1022.5" y="252.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">登录变化</text>
+<text x="1022.5" y="326.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">当前身份</text>
+<rect x="1150" y="355" width="275" height="70" fill="#f2effa"/><path d="M1150,355 H1425 M1150,425 H1425" stroke="#78649d" stroke-width="2"/>
+<text x="1287.5" y="390.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">D5  操作记录</text>
+<text x="1022.5" y="357.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">账户操作信息</text>
+<rect x="40" y="685" width="200" height="100" rx="0" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="140.0" y="735.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">E 用户</text>
+<rect x="440" y="685" width="300" height="100" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="590.0" y="721.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">P2</text>
+<text x="590.0" y="749.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">图书与交易处理</text>
+<text x="340.0" y="697.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">图书 / 交易请求</text>
+<text x="340.0" y="784.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">图书信息 / 金额 / 结果</text>
+<rect x="1150" y="605" width="275" height="70" fill="#f2effa"/><path d="M1150,605 H1425 M1150,675 H1425" stroke="#78649d" stroke-width="2"/>
+<text x="1287.5" y="640.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">D2  登录状态</text>
+<text x="1022.5" y="681.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">当前身份</text>
+<rect x="1150" y="710" width="275" height="70" fill="#f2effa"/><path d="M1150,710 H1425 M1150,780 H1425" stroke="#78649d" stroke-width="2"/>
+<text x="1287.5" y="745.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">D3  图书及库存</text>
+<text x="1022.5" y="712.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">资料 / 库存变化</text>
+<text x="1022.5" y="786.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">图书资料 / 库存</text>
+<rect x="1150" y="815" width="275" height="70" fill="#f2effa"/><path d="M1150,815 H1425 M1150,885 H1425" stroke="#78649d" stroke-width="2"/>
+<text x="1287.5" y="850.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">D4  采购和销售记录</text>
+<text x="1022.5" y="817.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">成功交易</text>
+<rect x="1150" y="920" width="275" height="70" fill="#f2effa"/><path d="M1150,920 H1425 M1150,990 H1425" stroke="#78649d" stroke-width="2"/>
+<text x="1287.5" y="955.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">D5  操作记录</text>
+<text x="1022.5" y="922.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">图书操作信息</text>
+<rect x="40" y="1195" width="200" height="100" rx="0" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="140.0" y="1245.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">E 用户</text>
+<rect x="440" y="1195" width="300" height="100" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="590.0" y="1231.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">P3</text>
+<text x="590.0" y="1259.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">经营记录查询</text>
+<text x="340.0" y="1207.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">管理查询</text>
+<text x="340.0" y="1294.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">汇总 / 报表 / 日志</text>
+<rect x="1150" y="1115" width="275" height="70" fill="#f2effa"/><path d="M1150,1115 H1425 M1150,1185 H1425" stroke="#78649d" stroke-width="2"/>
+<text x="1287.5" y="1150.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">D2  登录状态</text>
+<text x="1022.5" y="1191.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">当前身份</text>
+<rect x="1150" y="1220" width="275" height="70" fill="#f2effa"/><path d="M1150,1220 H1425 M1150,1290 H1425" stroke="#78649d" stroke-width="2"/>
+<text x="1287.5" y="1255.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">D4  采购和销售记录</text>
+<text x="1022.5" y="1296.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">交易明细</text>
+<rect x="1150" y="1325" width="275" height="70" fill="#f2effa"/><path d="M1150,1325 H1425 M1150,1395 H1425" stroke="#78649d" stroke-width="2"/>
+<text x="1287.5" y="1360.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">D5  操作记录</text>
+<text x="1022.5" y="1401.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">员工 / 系统操作</text>
+<text x="740.0" y="1505.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">图中重复出现的 D1—D5 分别表示同一组数据。</text>
+</svg>

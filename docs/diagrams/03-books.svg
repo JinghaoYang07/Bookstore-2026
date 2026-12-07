@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="970" viewBox="0 0 1480 970">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#50657a"/></marker></defs>
+<rect width="1480" height="970" fill="white"/>
+<polyline points="740.0,190 740,230 185,230 185.0,270" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="185.0,335 185.0,380" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="185.0,530 185.0,600" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="185.0,700 185.0,770" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="330,455.0 355,455 355,915 330,915.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="740.0,190 740,230 555,230 555.0,270" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="555.0,335 555.0,380" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="555.0,530 555.0,600" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="555.0,700 555.0,770" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="700,455.0 725,455 725,915 700,915.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="740.0,190 740,230 925,230 925.0,270" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="925.0,335 925.0,380" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="925.0,530 925.0,600" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="925.0,700 925.0,770" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1070,455.0 1095,455 1095,915 1070,915.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="740.0,190 740,230 1295,230 1295.0,270" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1295.0,335 1295.0,380" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1295.0,530 1295.0,600" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1295.0,700 1295.0,770" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1440,455.0 1465,455 1465,915 1440,915.0" fill="none" stroke="#50657a" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="740.0" y="42.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" fill="#23354a">图书管理流程</text>
+<rect x="565" y="125" width="350" height="65" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="740.0" y="157.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">图书业务请求</text>
+<rect x="40" y="270" width="290" height="65" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="185.0" y="302.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">查询</text>
+<polygon points="185.0,380 330,455.0 185.0,530 40,455.0" fill="#fff7e6" stroke="#b48a38" stroke-width="2"/>
+<text x="185.0" y="443.1" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" fill="#23354a">有查询权限</text>
+<text x="185.0" y="466.90000000000003" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" fill="#23354a">且查询条件有效？</text>
+<rect x="40" y="600" width="290" height="100" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="185.0" y="637.4" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">组合各项查询条件</text>
+<text x="185.0" y="662.6" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">获取匹配的图书</text>
+<rect x="40" y="770" width="290" height="100" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="185.0" y="807.4" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">显示图书列表</text>
+<text x="185.0" y="832.6" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">无匹配时提示未找到</text>
+<text x="235.0" y="564.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">通过</text>
+<text x="185.0" y="915.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" fill="#23354a">未通过 → 提示失败原因</text>
+<rect x="410" y="270" width="290" height="65" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="555.0" y="302.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">录入 / 修改</text>
+<polygon points="555.0,380 700,455.0 555.0,530 410,455.0" fill="#fff7e6" stroke="#b48a38" stroke-width="2"/>
+<text x="555.0" y="443.1" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" fill="#23354a">允许维护图书</text>
+<text x="555.0" y="466.90000000000003" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" fill="#23354a">且图书信息有效？</text>
+<rect x="410" y="600" width="290" height="100" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="555.0" y="637.4" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">首次录入完整资料</text>
+<text x="555.0" y="662.6" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">或按 ISBN 修改资料</text>
+<rect x="410" y="770" width="290" height="100" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="555.0" y="807.4" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">保存图书资料</text>
+<text x="555.0" y="832.6" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">记录操作并显示结果</text>
+<text x="605.0" y="564.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">通过</text>
+<text x="555.0" y="915.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" fill="#23354a">未通过 → 提示失败原因</text>
+<rect x="780" y="270" width="290" height="65" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="925.0" y="302.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">购买</text>
+<polygon points="925.0,380 1070,455.0 925.0,530 780,455.0" fill="#fff7e6" stroke="#b48a38" stroke-width="2"/>
+<text x="925.0" y="443.1" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" fill="#23354a">允许购买且图书存在</text>
+<text x="925.0" y="466.90000000000003" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" fill="#23354a">数量为正、库存充足？</text>
+<rect x="780" y="600" width="290" height="100" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="925.0" y="637.4" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">计算本次总价</text>
+<text x="925.0" y="662.6" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">扣减库存并记录收入</text>
+<rect x="780" y="770" width="290" height="100" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="925.0" y="807.4" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">保存交易及库存变化</text>
+<text x="925.0" y="832.6" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">显示购买结果和金额</text>
+<text x="975.0" y="564.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">通过</text>
+<text x="925.0" y="915.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" fill="#23354a">未通过 → 提示失败原因</text>
+<rect x="1150" y="270" width="290" height="65" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="1295.0" y="302.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#23354a">进货</text>
+<polygon points="1295.0,380 1440,455.0 1295.0,530 1150,455.0" fill="#fff7e6" stroke="#b48a38" stroke-width="2"/>
+<text x="1295.0" y="443.1" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" fill="#23354a">允许进货且图书存在</text>
+<text x="1295.0" y="466.90000000000003" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" fill="#23354a">数量、价格有效？</text>
+<rect x="1150" y="600" width="290" height="100" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="1295.0" y="637.4" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">按 ISBN 增加库存</text>
+<text x="1295.0" y="662.6" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">根据进货价格记录支出</text>
+<rect x="1150" y="770" width="290" height="100" rx="10" fill="#eff6ff" stroke="#41678f" stroke-width="2"/>
+<text x="1295.0" y="807.4" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">保存交易及库存变化</text>
+<text x="1295.0" y="832.6" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#23354a">显示进货结果和支出</text>
+<text x="1345.0" y="564.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#23354a">通过</text>
+<text x="1295.0" y="915.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" fill="#23354a">未通过 → 提示失败原因</text>
+</svg>
