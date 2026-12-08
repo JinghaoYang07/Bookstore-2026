@@ -84,7 +84,7 @@ int main() {
             users.import(num, TotalCost, books);
         }
         else {
-            std::cout << "^_^" << '\n';
+            std::cout << "Invalid" << '\n';
         }
     }
     return 0;
