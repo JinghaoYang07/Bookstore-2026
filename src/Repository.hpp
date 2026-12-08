@@ -238,21 +238,22 @@ public:
             std::cout << '\n';
         }
     }
-    void buy(const std::string &ISBN, const long long &num) {
+    std::array<double,2> buy(const std::string &ISBN, const long long &num) {
         auto ret = B_ISBN.find(ISBN);
         if(ret.size() == 0 || ret.size() > 1 || num <= 0) {
             std::cout << "Invalid\n";
-            return ;
+            return {-1, -1};
         }
         Book book;
         Main.read(book, ret[0]);
         if(book.res < num) {
             std::cout << "Invalid\n";
-            return ;
+            return {-1, -1};
         }
         book.res -= num;
         Main.update(book, ret[0]);
         std::cout << std::fixed << std::setprecision(2) << 1.0 * num * book.price << '\n';
+        return {1.0 * num * book.price, 0.0};
     }
     friend class Users;
 };

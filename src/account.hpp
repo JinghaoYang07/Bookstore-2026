@@ -1,6 +1,5 @@
 #pragma once
 #include "Repository.hpp"
-#include <iomanip>
 #include <iostream>
 /*
 
@@ -12,6 +11,7 @@ struct User {
 class Users {
 private:
     MemoryRiver <User> Main;
+    MemoryRiver <std::array<double,2>> Logs;
     BlockLinkedList B_ID;
     std::vector <User> stack;
     std::vector <int> choice;
@@ -22,7 +22,7 @@ public:
         }
         A[B.size()] = '\0';
     }
-    Users() : Main("Main1"), B_ID("B_ID1", "D_ID1") {
+    Users() : Main("Main1"), Logs("Logs"), B_ID("B_ID1", "D_ID1") {
         bool exist = false;
         {
             std::ifstream file("Main1", std::ios::binary);
@@ -38,6 +38,14 @@ public:
             int index = Main.endpos();
             Main.write(user);
             B_ID.insert(user.ID, index);
+        }
+        exist = false;
+        {
+            std::ifstream file("Logs", std::ios::binary);
+            exist = file.is_open();
+        }
+        if(!exist) {
+            Logs.initialise();
         }
     }
     int now_prv() {
@@ -388,6 +396,17 @@ public:
         book.totalcost += TotalCost;
         book.res += Quantity;
         Books.Main.update(book, choice.back());
+        int count = 0;
+        Logs.get_info(count, 1);
+        std::array <double,2> ret = {0.0, TotalCost};
+        if(count) {
+            std::array <double,2> log;
+            Logs.read(log, Logs.endpos() - sizeof(std::array<double,2>));
+            ret[0] += log[0], ret[1] += log[1];
+        }
+        count++;
+        Logs.write_info(count, 1);
+        Logs.write(ret);
     }
     void show(const std::string &req, Repository &Books) {
         if(now_prv() < 1) {
@@ -429,6 +448,50 @@ public:
             std::cout << "Invalid\n";
             return ;
         }
-        Books.buy(ISBN, num);
+        std::array <double,2> ret = Books.buy(ISBN, num);
+        if(ret[0] < 0 || ret[1] < 0) {
+            return ;
+        }
+        int count = 0;
+        Logs.get_info(count, 1);
+        if(count) {
+            std::array <double,2> log;
+            Logs.read(log, Logs.endpos() - sizeof(std::array<double,2>));
+            ret[0] += log[0], ret[1] += log[1];
+        }
+        count++;
+        Logs.write_info(count, 1);
+        Logs.write(ret);
+    }
+    void show_finance(int need = -1) {
+        if(now_prv() != 7) {
+            std::cout << "Invalid\n";
+            return ;
+        }
+        if(need == 0) {
+            std::cout << '\n';
+            return ;
+        }
+        int count = 0;
+        Logs.get_info(count, 1);
+        if(need > count) {
+            std::cout << "Invalid\n";
+            return ;
+        }
+        std::cout << std::fixed << std::setprecision(2);
+        if(count == 0) {
+            std::cout << "+ " << 0.0 << " - " << 0.0 << '\n';
+            return ;
+        }
+        if(need == -1 || need == count) {
+            std::array <double,2> log;
+            Logs.read(log, Logs.endpos() - sizeof(std::array<double,2>));
+            std::cout << "+ " << log[0] << " - " << log[1] << '\n';
+            return ;
+        }
+        std::array <double,2> log1, log2;
+        Logs.read(log2, Logs.endpos() - sizeof(std::array<double,2>));
+        Logs.read(log1, Logs.endpos() - (need + 1) * sizeof(std::array<double,2>));
+        std::cout << "+ " << (log2[0] - log1[0]) << " - " << (log2[1] - log1[1]) << '\n';
     }
 };
