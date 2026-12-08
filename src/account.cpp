@@ -367,7 +367,7 @@ void Users::modify(std::string req, Repository &Books) {
     }
 }
 void Users::import(const int &Quantity, const double &TotalCost, Repository &Books) {
-    if(now_prv() < 3) {
+    if(now_prv() < 3 || Quantity <= 0 || TotalCost <= 0) {
         std::cout << "Invalid\n";
         return ;
     }
@@ -432,7 +432,7 @@ void Users::show(const std::string &req, Repository &Books) {
     Books.show(req);
 }
 void Users::buy(const std::string &ISBN, const long long &num, Repository &Books) {
-    if(now_prv() < 1) {
+    if(now_prv() < 1 || num <= 0) {
         std::cout << "Invalid\n";
         return ;
     }
